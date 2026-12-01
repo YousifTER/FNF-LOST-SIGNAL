@@ -1,6 +1,11 @@
-# THE SIGNAL
+# FNF: LOST SIGNAL
 
-Main antagonist of FNF: LOST SIGNAL.
+Character: The Signal
 
 Type: Horror
-Design: Corrupted TV-headed monster
+
+Role: Main antagonist
+
+Design: Corrupted TV-headed monster with a distorted face, red and black colors, glitch effects, and long clawed arms.
+
+Mod: FNF: LOST SIGNAL
